@@ -1,0 +1,39 @@
+# --- Binaires compilés ---
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+ 
+# Binaire produit par `go build` à la racine (nom du dossier/module)
+/todo-cli
+/todo
+ 
+# Dossiers de sortie (Makefile, GoReleaser)
+/bin/
+/dist/
+ 
+# --- Tests et couverture ---
+# Binaires de test produits par `go test -c`
+*.test
+# Profils de couverture (`go test -coverprofile=coverage.out`)
+*.out
+coverage.*
+# Profils pprof
+*.prof
+ 
+# --- Workspaces Go (multi-modules, propres à chaque poste) ---
+go.work
+go.work.sum
+ 
+# --- Environnement local ---
+.env
+ 
+# --- Éditeurs et OS ---
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.swp
+.DS_Store
+ 
