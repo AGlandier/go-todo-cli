@@ -12,7 +12,7 @@ jobs:
       - uses: actions/checkout@v6
       - uses: actions/setup-go@v6
         with:
-          go-version-file: go.mod   # même version que celle déclarée dans go.mod
+          go-version-file: go.mod
       - run: make build
       - run: make test
 
@@ -25,4 +25,4 @@ jobs:
           go-version-file: go.mod
       - uses: golangci/golangci-lint-action@v9
         with:
-          version: v2.12   # fixez la version mineure ; vérifiez la dernière sur la page releases
+          version: v2.16
