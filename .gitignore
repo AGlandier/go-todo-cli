@@ -22,10 +22,6 @@ coverage.*
 # Profils pprof
 *.prof
  
-# --- Workspaces Go (multi-modules, propres à chaque poste) ---
-go.work
-go.work.sum
- 
 # --- Environnement local ---
 .env
  
