@@ -23,7 +23,7 @@ func Load(path string) ([]task.Task, error) {
 
 	err = json.Unmarshal(data, &tasks)
 	if err != nil {
-		return nil, ErrParsingTask
+		return nil, fmt.Errorf("%w : %w", ErrParsingTask, err)
 	}
 
 	return tasks, nil
